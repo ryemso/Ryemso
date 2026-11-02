@@ -42,6 +42,12 @@ ML/DL 프로젝트 경험도 보유하고 있지만, 현재 가장 자신 있게
 
 ## Selected Projects
 
+### [Port Problem Solving · 선박 식별 AI](./case-studies/port-vessel-matching/README.md)
+표기가 다른 항만 기록을 표준 선박 ID에 연결하는 entity matching 공모전 프로젝트입니다.  
+문자·발음·메타데이터·E5 임베딩·역방향 특징과 후보 재순위를 결합하고, 원본 그룹 분리와 행 독립 검증을 유지하며 **Public 0.8011 → 0.9357**까지 개선했습니다.
+
+**Python · LightGBM · CatBoost · E5 · Ranking · Entity Matching**
+
 ### [Cat Hero 보스 보상 수집 · 정산](https://github.com/ryemso/cat_hero_boss_reward)
 특정 보상이 유독 잘 나오지 않는다는 체감을 실제 기록으로 확인하기 위해 제작했습니다.  
 스크린샷 OCR로 보상·수량을 인식하고, 사용자가 확인한 기록과 클리어 날짜·시간을 수집해 **보스별 보상 등장 빈도와 클리어 시간대별 보상 분포**를 분석할 데이터를 쌓습니다.
