@@ -40,58 +40,41 @@ ML/DL 프로젝트 경험도 보유하고 있지만, 현재 가장 자신 있게
 
 > 대표 경험에서 가장 크게 배운 것은 **숫자를 만드는 것보다, 그 숫자가 어떤 데이터와 기준에서 만들어졌는지 설명할 수 있어야 한다**는 점입니다.
 
-## Selected Projects
+## Project & Repository Index
 
-### [Port Problem Solving · 선박 식별 AI](./case-studies/port-vessel-matching/README.md)
-표기가 다른 항만 기록을 표준 선박 ID에 연결하는 entity matching 공모전 프로젝트입니다.  
-문자·발음·메타데이터·E5 임베딩·역방향 특징과 후보 재순위를 결합하고, 원본 그룹 분리와 행 독립 검증을 유지하며 **Public 0.8011 → 0.9357**까지 개선했습니다.
+프로젝트 참여 형태와 기여도는 본인 확인 기준입니다. 개인 프로젝트 100%는 프로젝트 책임 범위를 뜻하며 AI 도구 없이 모든 코드를 독립 작성했다는 의미가 아닙니다. 팀 프로젝트 수치는 팀 전체 성과와 구분합니다.
 
-**Python · LightGBM · CatBoost · E5 · Ranking · Entity Matching**
+### AI / ML Research
+| 프로젝트 | 기간 | 참여 | 결과 |
+|---|---|---|---|
+| [선박 식별 AI](./case-studies/port-vessel-matching/README.md) | 2026.10.12–11.03 | 개인 100% | Public 0.8011 → 0.9357 |
+| [한우 등급 예측](https://github.com/ryemso/Hanwoo_ranke) | 2026.06–06.26 | 개인 100% | Macro-F1 0.219 |
+| [열수요 예측](https://github.com/ryemso/heat-demand-forecasting) | 2025.06–07 | 팀 30% | 팀 검증 RMSE 21.7 → 17.2 |
+| [인지장애 경험 예측](https://github.com/ryemso/cognitive-impairment-prediction) | 2025.06–07 | 팀 50% | 팀 실험 Recall 0.72 → 0.78 |
+| [LendingClub](https://github.com/ryemso/lendingclub-credit-risk) | 2025년 (상세 월 미확인) | 팀 20% | 팀 실험 XGBoost AUC 0.7163 |
 
-### [Cat Hero 보스 보상 수집 · 정산](https://github.com/ryemso/cat_hero_boss_reward)
-특정 보상이 유독 잘 나오지 않는다는 체감을 실제 기록으로 확인하기 위해 제작했습니다.  
-스크린샷 OCR로 보상·수량을 인식하고, 사용자가 확인한 기록과 클리어 날짜·시간을 수집해 **보스별 보상 등장 빈도와 클리어 시간대별 보상 분포**를 분석할 데이터를 쌓습니다.
+### Data & Business Analytics
+- [DARE 실무 사례](./case-studies/product-analytics-internship/README.md) — 2025.09, MongoDB·Python·Amplitude 사용자 행동 분석.
+- [Olist](https://github.com/ryemso/olist-ecommerce-analytics) — 2025년(상세 월 미확인), 팀 20%, 고객 유지·판매자·배송 분석.
+- [R 연봉 분석](./salary_analyz_new.R) — 개인 100%, 회귀·상관분석·KNN 학습. 분류 코드의 누수 검증 필요.
+- [NASDAQ 텍스트 분석](./NASDAQ_cloud.R) — 개인 100%, R 기반 뉴스 빈도 분석 및 WordCloud.
 
-현재 보상 수기 입력·마스터 연결, 정산, 원본·마킹 이미지 자동 전송, 관리자 조회·CSV 내보내기를 구현했으며, 시간대별 분석은 수집 데이터로 진행할 예정입니다.  
-[웹판 사용하기](https://ryemso.github.io/cat_hero_boss_reward/)
+### AI Agent, Automation & Data Collection
+- [My Little Office](https://github.com/ryemso/my_little_office) — 2026.10 이후 기록, 개인 100%, Codex CLI·SQLite·MCP 기반 업무 배정·실행·승인. 최대 6개 작업 배정, 일부 모의 테스트.
+- [Cat Hero](https://github.com/ryemso/cat_hero_boss_reward) — 2026.10 이후 기록, 개인 100%, OCR·Supabase 데이터 수집 및 정산, 33개 템플릿과 웹/Windows 형태.
+- Binance Auto — 개인 100%, 비공개 연구 및 모의 운영 기록. 공개 API·5개 종목·3개 시간 프레임 기반 백테스트. 실거래 성과 없음.
 
-**Python · JavaScript · OCR · Supabase · Data Collection · GitHub Actions**
+### Application Development
+- [The Liquidation of Penny](https://github.com/ryemso/The-Liquidation-of-Penny) — 2026.09 이후 기록, 개인 100%, 6개 챕터·29개 방, 이벤트 로깅 및 회귀 테스트.
+- [Tableau 카드 게임](https://github.com/ryemso/tableau-cardgame) · [Hidden Word Game](https://github.com/ryemso/descarte_word) · [숫자 순서 기억 게임](https://github.com/ryemso/-) — 팀 프로젝트, 사용자 보고 기여도 100%(담당 범위 추가 확인 필요).
 
-### [Olist E-commerce Analytics](https://github.com/ryemso/olist-ecommerce-analytics)
-주문·결제·고객·상품·리뷰 데이터를 결합하며 n:n join 중복을 검증하고, **Seller 확보 · 고객 유지 · 배송 경험**을 분석했습니다.  
-관측 데이터의 상관·회귀 결과를 인과효과로 과장하지 않고 비즈니스 우선순위로 연결했습니다.
+### Learning & Repository Infrastructure
+- [코딩테스트](https://github.com/ryemso/code_test) — Python 알고리즘 및 프로그래머스 Lv.4 SQL 재귀 CTE 풀이.
+- [학습 기록](./learning-notes/) — Databricks·Spark·RAG·Context Engineering 개념 학습.
+- [Portpolio](https://github.com/ryemso/Portpolio) — 직무별 포트폴리오, 공통 프로젝트 정보, 온라인 이력서.
+- R 저장소 — 현재 비어 있음. 기존 R 실습은 이 프로필 저장소에 보존.
 
-**Python · Pandas · Tableau · Statistics · E-commerce Analytics**
-
-### [Heat Demand Forecasting](https://github.com/ryemso/heat-demand-forecasting)
-기상 데이터 기반 시간대별 열수요 예측 프로젝트입니다.  
-BiLSTM, CNN-LSTM, Attention 계열 구조와 시퀀스 생성·스케일링·검증 경계 문제를 점검해 **검증 RMSE 21.7 → 17.2**를 기록했습니다.
-
-**Python · TensorFlow/Keras · LSTM · CNN · Attention · Time Series**
-
-### [Hanwoo Grade Prediction](https://github.com/ryemso/Hanwoo_ranke)
-한우 개체·혈통·농장/지역·기상 데이터를 결합해 `LAST_GRADE` 16개 등급을 예측했습니다.  
-train에만 존재하는 도축 후 판정 변수의 누수 가능성을 제거하고, 실제 test에서 사용할 수 있는 정보만으로 재설계해 **Public Macro-F1 0.219**를 기록했습니다.
-
-**Python · CatBoost · XGBoost · Feature Engineering · Multi-class Classification**
-
-### [Cognitive Impairment Prediction](https://github.com/ryemso/cognitive-impairment-prediction)
-50세 이상 인구의 인지장애 경험 여부를 예측한 불균형 분류 프로젝트입니다.  
-False Negative 비용을 고려해 Recall을 핵심 지표로 두고 모델 비교, Stacking, Optuna, Threshold 조정을 실험했습니다.
-
-**Python · Scikit-learn · XGBoost · LightGBM · CatBoost · Optuna**
-
-### [LendingClub Credit Risk Modeling](https://github.com/ryemso/lendingclub-credit-risk)
-대출 상환 실패 가능성을 분류하고 클래스 불균형 처리와 여러 모델을 비교했습니다.  
-과거 notebook을 다시 검토하며 초기 **target leakage**를 확인했고, 이를 제거한 공개용 실험 흐름과 pipeline을 재구성했습니다.
-
-**Python · Imbalanced-learn · XGBoost · LightGBM · SHAP**
-
-### [The Liquidation of Penny](https://github.com/ryemso/The-Liquidation-of-Penny)
-금융·시장 개념을 전투와 성장 시스템으로 구현한 플레이 가능한 2D 액션 로그라이트 브라우저 프로토타입입니다.  
-게임 시스템뿐 아니라 **이벤트 로깅 · run 단위 플레이 분석 · 자동 회귀 테스트**까지 함께 설계했습니다.
-
-**JavaScript · Game Systems · Event Logging · Analytics**
+[전체 프로젝트 카테고리 탐색](https://ryemso.github.io/Portpolio/#archive)
 
 ## How I Work
 
@@ -117,9 +100,12 @@ Decision Support
 
 ## Portfolio
 
-- [Product Data Analyst](https://kimsportpolio.netlify.app/?ver=analyst)
-- [AI / Machine Learning](https://kimsportpolio.netlify.app/?ver=ai)
-- [Business / Growth Analytics](https://kimsportpolio.netlify.app/?ver=strategy)
+- [FDE / AI Agent & AX](https://ryemso.github.io/Portpolio/?ver=fde)
+- [온라인 이력서](https://ryemso.github.io/Portpolio/resume/)
+
+- [Product Data Analyst](https://ryemso.github.io/Portpolio/?ver=analyst)
+- [AI / Machine Learning](https://ryemso.github.io/Portpolio/?ver=ai)
+- [Business / Growth Analytics](https://ryemso.github.io/Portpolio/?ver=strategy)
 
 ## Contact
 
