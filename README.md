@@ -48,7 +48,7 @@ ML/DL 프로젝트 경험도 보유하고 있지만, 현재 가장 자신 있게
 | 프로젝트 | 기간 | 참여 | 결과 |
 |---|---|---|---|
 | [선박 식별 AI](./case-studies/port-vessel-matching/README.md) | 2026.10.12–11.03 | 개인 100% | Public 0.8011 → 0.9357 |
-| [한우 등급 예측](https://github.com/ryemso/Hanwoo_ranke) | 2026.06–06.26 | 개인 100% | Macro-F1 0.219 |
+| [한우 등급 예측](https://github.com/ryemso/hanwoo-grade-prediction) | 2026.06–06.26 | 개인 100% | Macro-F1 0.219 |
 | [열수요 예측](https://github.com/ryemso/heat-demand-forecasting) | 2025.06–07 | 팀 30% | 팀 검증 RMSE 21.7 → 17.2 |
 | [인지장애 경험 예측](https://github.com/ryemso/cognitive-impairment-prediction) | 2025.06–07 | 팀 50% | 팀 실험 Recall 0.72 → 0.78 |
 | [LendingClub](https://github.com/ryemso/lendingclub-credit-risk) | 2025년 (상세 월 미확인) | 팀 20% | 팀 실험 XGBoost AUC 0.7163 |
@@ -66,7 +66,7 @@ ML/DL 프로젝트 경험도 보유하고 있지만, 현재 가장 자신 있게
 
 ### Application Development
 - [The Liquidation of Penny](https://github.com/ryemso/The-Liquidation-of-Penny) — 2026.09 이후 기록, 개인 100%, 6개 챕터·29개 방, 이벤트 로깅 및 회귀 테스트.
-- [Tableau 카드 게임](https://github.com/ryemso/tableau-cardgame) · [Hidden Word Game](https://github.com/ryemso/descarte_word) · [숫자 순서 기억 게임](https://github.com/ryemso/-) — 비공개 저장소(접근 권한 필요), 팀 프로젝트, 사용자 보고 기여도 100%(담당 범위 추가 확인 필요).
+- [Tableau 카드 게임](https://github.com/ryemso/tableau-cardgame) · [Hidden Word Game](https://github.com/ryemso/hidden-word-game) · [숫자 순서 기억 게임](https://github.com/ryemso/number-sequence-memory-game) — 비공개 저장소(접근 권한 필요), 팀 프로젝트, 사용자 보고 기여도 100%(담당 범위 추가 확인 필요).
 
 ### Learning & Repository Infrastructure
 - [코딩테스트](https://github.com/ryemso/code_test) — 비공개 저장소(접근 권한 필요), Python 알고리즘 및 프로그래머스 Lv.4 SQL 재귀 CTE 풀이. 확인된 풀이 파일 Python 90개, SQL 1개.
