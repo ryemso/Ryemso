@@ -111,6 +111,10 @@ Decision Support
 
 프로젝트를 완료했다는 사실보다 **다른 사람이 문제 정의, 데이터, 실험, 결과를 다시 따라갈 수 있는 상태**로 남기는 것을 중요하게 생각합니다.
 
+## Learning Notes
+
+- [2026-12-01 · Databricks, RAG & Context Engineering](./learning-notes/2026-12-01-databricks-rag.md) — 데이터 플랫폼 및 검색 증강 생성 구조 학습, 기존 Python·SQL·자동화·AI Agent 활용 경험과의 연결, 후속 실습 계획. 직접 구현·운영 경험과 구분하여 기록합니다.
+
 ## Portfolio
 
 - [Product Data Analyst](https://kimsportpolio.netlify.app/?ver=analyst)
