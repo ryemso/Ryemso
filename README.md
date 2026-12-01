@@ -66,13 +66,13 @@ ML/DL 프로젝트 경험도 보유하고 있지만, 현재 가장 자신 있게
 
 ### Application Development
 - [The Liquidation of Penny](https://github.com/ryemso/The-Liquidation-of-Penny) — 2026.09 이후 기록, 개인 100%, 6개 챕터·29개 방, 이벤트 로깅 및 회귀 테스트.
-- [Tableau 카드 게임](https://github.com/ryemso/tableau-cardgame) · [Hidden Word Game](https://github.com/ryemso/descarte_word) · [숫자 순서 기억 게임](https://github.com/ryemso/-) — 팀 프로젝트, 사용자 보고 기여도 100%(담당 범위 추가 확인 필요).
+- [Tableau 카드 게임](https://github.com/ryemso/tableau-cardgame) · [Hidden Word Game](https://github.com/ryemso/descarte_word) · [숫자 순서 기억 게임](https://github.com/ryemso/-) — 비공개 저장소(접근 권한 필요), 팀 프로젝트, 사용자 보고 기여도 100%(담당 범위 추가 확인 필요).
 
 ### Learning & Repository Infrastructure
-- [코딩테스트](https://github.com/ryemso/code_test) — Python 알고리즘 및 프로그래머스 Lv.4 SQL 재귀 CTE 풀이.
+- [코딩테스트](https://github.com/ryemso/code_test) — 비공개 저장소(접근 권한 필요), Python 알고리즘 및 프로그래머스 Lv.4 SQL 재귀 CTE 풀이. 확인된 풀이 파일 Python 90개, SQL 1개.
 - [학습 기록](./learning-notes/) — Databricks·Spark·RAG·Context Engineering 개념 학습.
 - [Portpolio](https://github.com/ryemso/Portpolio) — 직무별 포트폴리오, 공통 프로젝트 정보, 온라인 이력서.
-- R 저장소 — 현재 비어 있음. 기존 R 실습은 이 프로필 저장소에 보존.
+- R 저장소 — 현재 비공개 및 비어 있음. 기존 R 실습은 이 프로필 저장소에 보존.
 
 [전체 프로젝트 카테고리 탐색](https://ryemso.github.io/Portpolio/#archive)
 
