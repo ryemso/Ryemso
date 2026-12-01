@@ -22,23 +22,23 @@ Descriptions and Topics were saved through the signed-in browser, then independe
 
 | Repository | Visibility | Description | Topics |
 |---|---|---|---|
-| Ryemso | public | Data / Product Analyst 김동현 | 서비스 로그 분석·데이터 검증·AI/ML 프로젝트·학습 기록 | data-analytics, learning-notes, machine-learning, portfolio |
+| Ryemso | public | Data / Product Analyst 김동현 \| 서비스 로그 분석·데이터 검증·AI/ML 프로젝트·학습 기록 | data-analytics, learning-notes, machine-learning, portfolio |
 | R | private | 비어 있는 저장소 유지 — 메타데이터 미설정 | 미설정 |
-| tableau-cardgame | private | Tableau 학습용 카드 기억 게임 | JavaScript 사용자 인터랙션·웹 애플리케이션 | javascript, memory-game, tableau, web-development |
-| hidden-word-game | private | Hidden Word Game | 단어 찾기·사용자 인터랙션·사운드 이스터에그를 구현한 웹 게임 | javascript, web-development, word-game |
-| number-sequence-memory-game | private | 숫자 순서 기억 게임 | HTML·JavaScript 기반 기억력 게임 프로젝트 기록 | javascript, memory-game, web-development |
-| heat-demand-forecasting | public | 기상·지사 데이터를 활용한 열수요 시계열 예측 | CNN-BiLSTM·누수 방지 전처리·검증 기록 | data-validation, deep-learning, forecasting, tensorflow, time-series |
-| cognitive-impairment-prediction | public | 50세 이상 인지장애 경험 여부 예측 | 불균형 분류·Optuna·앙상블·임계값 조정 | classification, imbalanced-data, machine-learning, optuna, scikit-learn |
-| code_test | private | Python·SQL 코딩테스트 학습 기록 | 백준·프로그래머스 풀이·재귀 CTE | BaekjoonHub 자동 업로드 | algorithms, coding-test, problem-solving, python, sql |
-| The-Liquidation-of-Penny | public | 투자·청산 테마 브라우저 로그라이트 게임 | 6개 챕터·보스 패턴·이벤트 로깅·회귀 테스트 | browser-game, game-analytics, game-development, javascript, roguelite |
+| tableau-cardgame | private | Tableau 학습용 카드 기억 게임 \| JavaScript 사용자 인터랙션·웹 애플리케이션 | javascript, memory-game, tableau, web-development |
+| hidden-word-game | private | Hidden Word Game \| 단어 찾기·사용자 인터랙션·사운드 이스터에그를 구현한 웹 게임 | javascript, web-development, word-game |
+| number-sequence-memory-game | private | 숫자 순서 기억 게임 \| HTML·JavaScript 기반 기억력 게임 프로젝트 기록 | javascript, memory-game, web-development |
+| heat-demand-forecasting | public | 기상·지사 데이터를 활용한 열수요 시계열 예측 \| CNN-BiLSTM·누수 방지 전처리·검증 기록 | data-validation, deep-learning, forecasting, tensorflow, time-series |
+| cognitive-impairment-prediction | public | 50세 이상 인지장애 경험 여부 예측 \| 불균형 분류·Optuna·앙상블·임계값 조정 | classification, imbalanced-data, machine-learning, optuna, scikit-learn |
+| code_test | private | Python·SQL 코딩테스트 학습 기록 \| 백준·프로그래머스 풀이·재귀 CTE \| BaekjoonHub 자동 업로드 | algorithms, coding-test, problem-solving, python, sql |
+| The-Liquidation-of-Penny | public | 투자·청산 테마 브라우저 로그라이트 게임 \| 6개 챕터·보스 패턴·이벤트 로깅·회귀 테스트 | browser-game, game-analytics, game-development, javascript, roguelite |
 | Portpolio | public | 김동현의 Data / Product Analytics · AI/ML · FDE 포트폴리오와 직무별 온라인 이력서 | data-analytics, github-pages, machine-learning, portfolio, resume |
-| Binance_Auto | private | 멀티 타임프레임 백테스트·AI 투자위원회 연구 | Python 데이터 파이프라인·모의매매·실거래 비활성 | backtesting, data-engineering, paper-trading-simulator, python, quantitative-research |
-| olist-ecommerce-analytics | public | Olist 이커머스 고객·판매자·배송 분석 | n:n JOIN 검증·고객 유지·비즈니스 인사이트 | business-analytics, data-analysis, ecommerce, pandas, tableau |
-| lendingclub-credit-risk | public | LendingClub 신용위험 분류 | 데이터 누수 점검·불균형 학습·모델 비교·SHAP | classification, credit-risk, machine-learning, shap, xgboost |
-| hanwoo-grade-prediction | public | 한우 최종 등급 예측 | 개체·혈통·기상 피처·누수 점검·CatBoost/XGBoost 앙상블 | catboost, classification, feature-engineering, machine-learning, xgboost |
-| cat_hero_boss_reward | public | 보스 보상 스크린샷 OCR → 사용자 확인·수정 → 기록·분배·정산 | 보상 분포 분석용 데이터 수집·Supabase·웹/Windows | computer-vision, data-collection, ocr, python, supabase |
-| my_little_office | public | Codex CLI·Python·SQLite 기반 AI 업무 실행 시스템 | 작업 배정·상태 관리·승인·검증 | ai-agents, codex, python, sqlite, workflow-automation |
-| Port-Problem-Solving | private | 항만 선박 식별 Entity Matching 연구 | 후보 검색·E5 임베딩·재순위·그룹 검증 | embeddings, entity-matching, information-retrieval, machine-learning, reranking |
+| Binance_Auto | private | 멀티 타임프레임 백테스트·AI 투자위원회 연구 \| Python 데이터 파이프라인·모의매매·실거래 비활성 | backtesting, data-engineering, paper-trading-simulator, python, quantitative-research |
+| olist-ecommerce-analytics | public | Olist 이커머스 고객·판매자·배송 분석 \| n:n JOIN 검증·고객 유지·비즈니스 인사이트 | business-analytics, data-analysis, ecommerce, pandas, tableau |
+| lendingclub-credit-risk | public | LendingClub 신용위험 분류 \| 데이터 누수 점검·불균형 학습·모델 비교·SHAP | classification, credit-risk, machine-learning, shap, xgboost |
+| hanwoo-grade-prediction | public | 한우 최종 등급 예측 \| 개체·혈통·기상 피처·누수 점검·CatBoost/XGBoost 앙상블 | catboost, classification, feature-engineering, machine-learning, xgboost |
+| cat_hero_boss_reward | public | 보스 보상 스크린샷 OCR → 사용자 확인·수정 → 기록·분배·정산 \| 보상 분포 분석용 데이터 수집·Supabase·웹/Windows | computer-vision, data-collection, ocr, python, supabase |
+| my_little_office | public | Codex CLI·Python·SQLite 기반 AI 업무 실행 시스템 \| 작업 배정·상태 관리·승인·검증 | ai-agents, codex, python, sqlite, workflow-automation |
+| Port-Problem-Solving | private | 항만 선박 식별 Entity Matching 연구 \| 후보 검색·E5 임베딩·재순위·그룹 검증 | embeddings, entity-matching, information-retrieval, machine-learning, reranking |
 
 ## Main profile
 
